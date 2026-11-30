@@ -1,0 +1,55 @@
+body{
+    background:linear-gradient(160deg, #1e3a8a 0%, #0f172a 40%,
+    #05070A 100%);
+    background-attachment: fixed;
+}
+body {
+          
+          color:#CBD5E1;
+          font-family: 'Plus Jakarta Sans', sans-serif;
+         line-height:1.5;
+        }
+
+.navbar {
+            background-color: #1E293B;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+            border-bottom:1px solid #38BDF8;
+
+        }
+        .Name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #F8FAFC;
+            text-decoration: none;
+        }
+
+        .nav-links a {
+           font-size: 1rem;
+            font-weight: 700;
+            color: #F8FAFC;
+            text-decoration: none;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            align-items:center;
+            gap: 1.5em;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color:#134675
+            font-size 0.95em;
+        }
+        .nav-links a:hover,
+        .nav-links a:focus-visible {
+            color: #858480;
+            outline: none;
+        }
+        .nav-link a:focus-visible {
+            outline: 2px solid #134675;
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
