@@ -2,6 +2,7 @@ body{
     background:linear-gradient(160deg, #1e3a8a 0%, #0f172a 40%,
     #05070A 100%);
     background-attachment: fixed;
+    margin:0;
 }
 body {
           
@@ -11,30 +12,34 @@ body {
         }
 
 .navbar {
-            background-color: #1E293B;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 1.5rem;
-            border-bottom:1px solid #38BDF8;
-            animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+           display: flex;
+           justify-content: space-between;
+              align-items: center;
+              background-color: #0f172a;
+              color:white;
+             padding: 0.5rem 1rem;
 
-        }
-        @keyframes drop {
-            from {
-                transform: translateY(-150%);
             }
-            to {
-                transform: translateY(100);
-            }
-        }
-
-         .Name {
-            font-size: 1.5rem;
-            font-weight: 1000;
-            color: #F8FAFC;
-            text-decoration: none;
-        }
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+    margin:0;
+    padding:0;
+}
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+.nav-links a:hover{
+    color:aqua;
+    text-decoration:underline;
+}
+.logo{
+    font-weight:800;
+    font-size:20px;
+    color:#1d8dd8;
+}
 
         h1{
             font-size: 4rem;
@@ -57,7 +62,7 @@ body {
             border:1px solid var(--line);
             transition:transform o.2s,background 0.2s}
         .btn.primary{
-            background:#1d8dd8;
+            background:#1d8dd8;                                                 
             color:#04102e;
             border-color:#1d8dd8;
         }   
@@ -67,34 +72,4 @@ body {
         }
         .btn:not(.primary):hover{
             background:rgba(255,255,255,0.08)
-        }
-
-        \\THIS IS FOR THE NAVBAR LINKS
-        
-        .nav-links a {
-           font-size: 1rem;
-            font-weight: 700;
-            color: #F8FAFC;
-            text-decoration: none;
-        }
-        .nav-links {
-            list-style: none;
-            display: flex;
-            align-items:center;
-            gap: 1.5em;
-        }
-        .nav-links a {
-            text-decoration: none;
-            color:#195e9e;
-            font-size: 0.95em;
-        }
-        .nav-links a:hover,
-        .nav-links a:focus-visible {
-            color: #858480;
-            outline: none;
-        }
-        .nav-link a:focus-visible {
-            outline: 2px solid #134675;
-            outline-offset: 3px;
-            border-radius: 4px;
         }
