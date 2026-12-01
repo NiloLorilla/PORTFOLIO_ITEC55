@@ -98,8 +98,12 @@ body {
             background:#1d8dd8;                                                 
             color:#04102e;
             border-color:#1d8dd8;
-        }           
-
+        }       
+         .btn.secondary{
+            background:transparent;
+            color:#1d8dd8;
+            border-color:#1d8dd8;
+         }
         .btn:hover{
             transform:translateY(-1px)
         }
