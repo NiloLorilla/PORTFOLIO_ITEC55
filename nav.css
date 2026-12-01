@@ -11,14 +11,14 @@ body {
          line-height:1.5;
         }
 
-.navbar {
+        .navbar {
            display: flex;
            justify-content: space-between;
               align-items: center;
               background-color: #0f172a;
               color:white;
              padding: 0.5rem 1rem;
-
+            font-family: 'Plus Jakarta Sans', sans-serif;
             }
 .nav-links{
     list-style:none;
