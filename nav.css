@@ -15,7 +15,7 @@ html{
     scroll-behavior: smooth;
 }
 section{
-    padding: 5rem 4rem;
+    padding: 6rem 5rem;
     margin:auto;
     max-width: 1200px;
     scroll-margin-top: 70px;
@@ -24,7 +24,7 @@ section{
 animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             }
 
-
+/*navbar*/
         .navbar {
            display: flex;
            justify-content: space-between;
@@ -69,7 +69,7 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
     color:#1d8dd8;
 }
 
-       
+       /*home section*/
         .home-content {
             display:flex;
             align-items:center;
@@ -140,6 +140,7 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
         .btn:not(.primary):hover{
             background:rgba(255,255,255,0.08)
         }
+    /*about section*/
          .about-content {
             display:flex;
             align-items:center;
