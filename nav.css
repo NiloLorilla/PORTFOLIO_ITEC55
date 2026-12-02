@@ -1,3 +1,4 @@
+/*general*/
 body{
     background:linear-gradient(160deg, #1e3a8a 0%, #0f172a 40%,
     #05070A 100%);
@@ -14,7 +15,9 @@ html{
     scroll-behavior: smooth;
 }
 section{
-    padding: 7rem 6rem;
+    padding: 5rem 4rem;
+    margin:auto;
+    max-width: 1200px;
     scroll-margin-top: 70px;
 }
 #Home{
