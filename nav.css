@@ -127,6 +127,28 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
         .btn:not(.primary):hover{
             background:rgba(255,255,255,0.08)
         }
+         .about-content {
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:3rem;
+        }
+        .about-image {
+            width: 250px;
+            height: 250px;
+            max-width:none;
+            object-fit:cover;
+            flex-shrink:0;
+            border-radius: 50%;
+            border: 3px solid #0a67a5;
+        }
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+        }
         footer{
             text-align:center;
         }
