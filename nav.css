@@ -31,6 +31,7 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
              padding: 0.5rem 1rem;
              border-bottom:1px solid #38BDF8;
              position:sticky;
+             flex-direction:coluwn;
              top:0;
              z-index:100;
             animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
@@ -125,4 +126,7 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
         }
         .btn:not(.primary):hover{
             background:rgba(255,255,255,0.08)
+        }
+        footer{
+            text-align:center;
         }
