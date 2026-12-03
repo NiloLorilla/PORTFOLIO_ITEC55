@@ -136,7 +136,24 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             border-radius: 50%;
             border: 3px solid #0a67a5;
         }
-    /* Projects section */
+    /*skills section*/
+        .skills ul {
+            list-style:none;
+            margin-top:10px;
+            display:flex;
+            flex-wrap:wrap;
+            gap: 8px;
+        }
+        .skills li {
+            display:inline-block;
+            background-color:#1c5b85;
+            color:white;
+            padding:10px 20px;
+            margin: 8px;
+            border-radius:20px;
+
+        }
+    /*projects section*/
         .projects-grid {
             display:grid;
             grid-template-columns:  repeat(auto-fit, minmax(260px, 1fr));
@@ -170,6 +187,34 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             flex-direction: column;
             gap:0.6rem;
             flex:1;
+        }
+        .project-info h3{
+            font-size:1.2rem;
+            font-weight:800;
+            color:#1d8dd8;
+            text-align: left;
+            padding:0;
+        }
+        .project-info p{
+            margin:0;
+            font-size: 0.95rem;
+        }
+        .tags{
+            display:flex;
+            flex-wrap: wrap;
+            gap:0.5rem;
+        }
+        .tags span {
+            background:rgba (56,189,248,0.12);
+            border: 1px solid #38BDF8;
+            color:#38BDF8;
+            padding:0.15rem 0.7rem;
+            border-radius: 999px;
+            font-size:0.8;
+        }
+        .project-info .btns {
+            justify-content: flex-start;
+            margin-top:auto;
         }
         footer{
             text-align:center;
