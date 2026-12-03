@@ -57,8 +57,6 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
     color:aqua;
     background-color:#49545c;
     opacity:50%;
-    width:1rem;
-    height: 3px;
 }
 .logo{
     font-weight:800;
@@ -130,6 +128,7 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             background:rgba(255,255,255,0.08)
         }
     /*about section*/
+        
          .about-content {
             display:flex;
             align-items:center;
@@ -241,6 +240,12 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             border:1px solid;
             transition:transform 0.2s,background 0.2s
         }
+         .contact-list .gmail {
+            background:#1d8dd8;                                                 
+            color:#04102e;
+            border-color:#6dc0e0;
+        }     
+        
         .contact-list .facebook {
             background:#1d8dd8;                                                 
             color:#04102e;
@@ -255,7 +260,8 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             background:#1d8dd8;                                                 
             color:#04102e;
             border-color:#6dc0e0;
-        }       
+        }
+
             .contact-list a:hover{
             transform:translateY(-3px);
             }
@@ -263,7 +269,7 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             text-align:center;
         }
         /*media queries*/
-         @media (max-width: 768px) {
+         @media (max-width: 1024px) {
             .home-content,
             .about-content {
                 flex-direction: column;
@@ -272,7 +278,40 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             .home-text h1, .home-text h3 {
                 text-align: center;
             }
+        
         }
+        @media (max-width:1024px){
+            .home-image,
+            about-image{
+                display:block;
+            }
+            .Home{
+                flex-direction:column-reverse;
+                margin: 5rem 0;
+                gap: 5rem;
+            }
+            .home-content{
+                align-items:center;
+                text-align:center;
+            }
+            .home-image{
+                width:52vw;
+            }
+
+            .about{
+                flex-direction:column-reverse;
+                text-align:center;
+            }
+            .about-img{
+                width:52vw;
+            }
+            .contact-list{
+                flex-direction:column;
+            }
+
+
+
+
         /*animations*/
          @keyframes drop {
             from {
@@ -281,4 +320,5 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             to {
                 transform: translateY(0);
             }
+        }
         }
