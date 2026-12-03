@@ -1,16 +1,12 @@
 /*general*/
 body{
-    background:linear-gradient(160deg, #1e3a8a 0%, #0f172a 40%,
-    #05070A 100%);
-    background-attachment: fixed;
+    background:linear-gradient(180deg, #05070A 0%, #0f172a 20%,
+    #1f3f97 100%);
     margin:0 auto;
+     color:#CBD5E1;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    line-height:1.5;
 }
-body {
-          
-          color:#CBD5E1;
-          font-family: 'Plus Jakarta Sans', sans-serif;
-         line-height:1.5;
-        }
 html{
     scroll-behavior: smooth;
 }
@@ -34,19 +30,11 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
              padding: 0.5rem 1rem;
              border-bottom:1px solid #38BDF8;
              position:sticky;
-             flex-direction:column;
+             flex-direction:row;
              top:0;
              z-index:100;
             animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             }
-    @keyframes drop {
-            from {
-                transform: translateY(-150%);
-            }
-            to {
-                transform: translateY(0);
-            }
-        }
 .nav-links{
     list-style:none;
     display:flex;
@@ -102,15 +90,7 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
         .home-text h1 {
             padding:0 0 0.1rem 0;
         }
-        @media (max-width: 768px) {
-            .home-content {
-                flex-direction: column;
-                text-align: center;
-            }
-            .home-text h1, .home-text h3 {
-                text-align: center;
-            }
-        }
+
        .btns{display:flex;
             flex-wrap:wrap;
             gap:1rem;
@@ -156,13 +136,26 @@ animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
             border-radius: 50%;
             border: 3px solid #0a67a5;
         }
-        @media (max-width: 768px) {
+        footer{
+            text-align:center;
+        }
+        /*media queries*/
+         @media (max-width: 768px) {
+            .home-content,
             .about-content {
                 flex-direction: column;
                 text-align: center;
             }
-            
+            .home-text h1, .home-text h3 {
+                text-align: center;
+            }
         }
-        footer{
-            text-align:center;
+/*animations*/
+         @keyframes drop {
+            from {
+                transform: translateY(-150%);
+            }
+            to {
+                transform: translateY(0);
+            }
         }
