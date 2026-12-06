@@ -23,6 +23,11 @@ section{
     color: #f8fafc;
 }
 /*navbar*/
+#menu-icon {
+    font-size:3.6rem;
+    color:#3baf95;
+    display:none;
+}
         .navbar {
            display: flex;
            justify-content: space-between;
@@ -94,13 +99,18 @@ section{
         .home-text h1 {
             margin-bottom:0.3rem;
         }
-
+        .home-text span {
+            color:#4cebbc;
+        }
+        .home-text i {
+            color:#fd3db5;
+        }
        .btns{
             display:flex;
             flex-wrap:wrap;
             gap:1rem;
             justify-content:center;
-            margin-top:1.5ren;
+            margin-top:1.5rem;
         }
         .btn{
             display:inline-block;
@@ -108,7 +118,6 @@ section{
             border-radius: 999px;
             text-decoration: none;
             font-weight:500;
-            border:1px solid var(#1d8dd8);
             transition:transform 0.2s,background 0.2s}
         .btn.primary{
             background:#4cebbc;                                                 
@@ -156,10 +165,10 @@ section{
             overflow:hidden;
             display:flex;
             flex-direction:column;
-            transition:transform 0.3 ease, box-shadow 0.3s ease, border-color 0.3 ease;
+            transition:transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
         }
         .project-card:hover {
-            transform:translate(-6x);
+            transform:translate(-4px);
             border-color: #4cebbc;
             box-shadow: 0 0 25px #38bdf866;
         }
@@ -200,9 +209,8 @@ section{
             border-radius: 999px;
             font-size:0.8rem;
         }
-        .project-info .btns {
+        .project-info .projectbtns {
             justify-content: flex-start;
-            margin-top:auto;
         }
     /*contact*/
         .contact-list{
@@ -221,24 +229,24 @@ section{
             transition:transform 0.2s,background 0.2s
         }
          .contact-list .gmail {
-            background:#1d8dd8;                                                 
-            color:#04102e;
+             background:#16423E;                                                 
+            color:#4cebbc;
             border-color:#6dc0e0;
         }     
         
         .contact-list .facebook {
-            background:#1d8dd8;                                                 
-            color:#04102e;
+             background:#16423E;                                                 
+            color:#4cebbc;
             border-color:#6dc0e0;
         }
         .contact-list .github {
-            background:#1d8dd8;                                                 
-            color:#04102e;
+             background:#16423E;                                                 
+            color:#4cebbc;
             border-color:#6dc0e0;
         }     
         .contact-list .instagram {
-            background:#1d8dd8;                                                 
-            color:#04102e;
+             background:#16423E;                                                 
+            color:#4cebbc;
             border-color:#6dc0e0;
         }
 
@@ -264,14 +272,13 @@ section{
                 flex-direction: column;
                 text-align: center;
             }
-            .home-text h1, .home-text h3 {
+            .home-text h1, .home-text h3 ,home-text h4{
                 text-align: center;
             }
         
         }
         @media (max-width:1024px){
-            .home-image,
-            about-image{
+            .home-image,about-image{
                 display:block;
             }
             section {padding:6rem 6%; min-height:auto;};
