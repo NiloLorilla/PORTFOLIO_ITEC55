@@ -72,6 +72,15 @@ section{
 }
 
        /*home section & about*/
+       #Home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6rem;
+    padding-top: 1rem;
+}
+
         .home-content,
         .about-content {
             display:flex;
@@ -102,6 +111,7 @@ section{
 
         .home-text h1 {
             margin-bottom:0.3rem;
+            font-size:3rem;
         }
         .home-text span {
             color:#4cebbc;
