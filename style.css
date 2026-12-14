@@ -2,7 +2,6 @@
 * {
     box-sizing: border-box;
     margin:0;
-    font-family: 'Poppins', sans-serif;
     scroll-behavior: smooth;
 }
 body{
@@ -10,6 +9,7 @@ body{
     #020E0E 100%);
     line-height:1.6;
     color:#CBD5E1;
+    font-family: 'Verdana', sans-serif;
 }
 section{
     padding: 5rem 6%;
@@ -67,7 +67,7 @@ section{
 
 .nav-links a:hover,
 .nav-links a.active{
-    color:aqua;
+    color:rgb(1, 253, 98);
     background-color:#49545c;
 }
 
@@ -91,8 +91,9 @@ section{
          .home-image,
         .about-image  {
             width: 250px;
-            height: 250px;
+            height: auto;
             object-fit:cover;
+            align-items:center;
             flex-shrink:0;
             border-radius: 50%;
             border: 3px solid #16423E;
@@ -117,7 +118,10 @@ section{
             color:#4cebbc;
         }
         .home-text i {
-            color:#fd3db5;
+            color:#f37ac4;
+        }
+        .about-content span{
+            color:#4cebae;
         }
        .btns{
             display:flex;
