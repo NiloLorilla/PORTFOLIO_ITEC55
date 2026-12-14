@@ -296,13 +296,13 @@ section{
         flex-direction: column;
     }
 
-    .Home,
-    .about {
+    #Home,
+    #About {
         flex-direction: column-reverse;
         text-align: center;
     }
 
-    .Home {
+    #Home {
         margin: 5rem 0;
         gap: 5rem;
     }
