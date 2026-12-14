@@ -79,6 +79,7 @@ section{
     justify-content: space-between;
     gap: 6rem;
     padding-top: 1rem;
+     animation: drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
 }
 
         .home-content,
@@ -273,6 +274,8 @@ section{
             }
         footer{
             text-align:center;
+            background-color: #132b29;
+            padding:1rem;
         }
         /*animations*/
          @keyframes drop {
