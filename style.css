@@ -163,11 +163,22 @@ section{
             gap: 12px;
         }
         .skills li {
-            background-color:#1c5b85;
+            background-color:#4ae4b66b;
             color:white;
+            border:1px solid #3baf95;
             padding:12px 24px;
             margin: 8px;
             border-radius:20px;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+            cursor: default;
+        }
+        .skills li:hover {
+            transform:translate (-4px);
+            background:#4ae4b66b;
+            box-shadow: 0 0 18px #4ae4b66b;
+        }
+        .skills i {
+            font-size:20px;
         }
         /*Photography section*/
         .photogrid {
@@ -305,6 +316,9 @@ section{
             .contact-list a:hover{
             transform:translateY(-3px);
             }
+            .contact-list i {
+            font-size:20px;
+        }
         footer{
             text-align:center;
             background-color: #132b29;
