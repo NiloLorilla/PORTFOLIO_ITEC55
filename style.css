@@ -17,11 +17,6 @@ section{
     max-width: 1200px;
     scroll-margin-top: 72px;
 }
-.section-title {
-    font-size:2rem;
-    margin: 0 0 2rem;
-    color: #f8fafc;
-}
 /*navbar*/
         .navbar {
            display: flex;
@@ -115,13 +110,13 @@ section{
             font-size:3rem;
         }
         .home-text span {
-            color:#4cebbc;
+            color:#4cebaea6;
         }
         .home-text i {
             color:#f37ac4;
         }
         .about-content span{
-            color:#4cebae;
+            color:#4cebaea6;
         }
        .btns{
             display:flex;
@@ -153,6 +148,9 @@ section{
             background:#ffffff14;
         }
         /*skills section*/
+        #Skills h1 span{
+            color:#4cebaea6;
+        }
         .skills ul {
             list-style:none;
             margin-top:10px;
@@ -178,6 +176,9 @@ section{
             font-size:20px;
         }
         /*Photography section*/
+        #Photography h1 span{
+            color:#4cebaea6;
+        }
         .photogrid {
             width:100%;
             margin: 0 auto;
@@ -211,6 +212,9 @@ section{
         }
         
         /*projects section*/
+        #Projects h1 span{
+            color:#4cebaea6;
+        }
         .projects-grid {
             display:grid;
             grid-template-columns:  repeat(auto-fit, minmax(260px, 1fr));
@@ -272,6 +276,9 @@ section{
             justify-content: flex-start;
         }
     /*contact*/
+    #Contact h1 span{
+            color:#4cebaea6;
+        }
         .contact-list{
             display:flex;
             flex-wrap:wrap;
