@@ -176,8 +176,8 @@ section{
             padding:30px;
             display:grid;
             grid-template-columns: repeat(5, 100px);
-            grid-template-rows: repeat (2, 130px);
-            gap: 20px;
+            grid-template-rows: repeat(2, 130px);
+            gap: 60px;
         }
         .photogrid img {
             width:200px;
@@ -197,9 +197,9 @@ section{
             filter: blur(4px);
         }
         .photogrid img:hover {
-            transform: scale(2);
+            transform: scale(1.5);
             z-index:10;
-            box-shadow:0 10px 30px rgba(0, 0, 0, 0. 45);
+            box-shadow:0 10px 30px rgba(0, 0, 0, 0.45);
 
         }
         
@@ -390,4 +390,24 @@ section{
     .nav-links.active {
         display: flex;
     }
+    @media (max-width: 768px) {
+    .photogrid {
+        width:6px;
+        height:auto;
+        padding:0%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .photogrid img {
+        width:150px;
+        height: 140px;
+    }
+     .photogrid img:hover {
+            transform: scale(1.25);
+            z-index:10;
+            box-shadow:0 10px 30px rgba(0, 0, 0, 0.45);
+
+        }
+}
 }
