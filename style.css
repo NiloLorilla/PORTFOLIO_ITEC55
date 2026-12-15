@@ -168,9 +168,42 @@ section{
             padding:12px 24px;
             margin: 8px;
             border-radius:20px;
+        }
+        /*Photography section*/
+        .photogrid {
+            width:400px;
+            height:340px;
+            padding:30px;
+            display:grid;
+            grid-template-columns: repeat(5, 100px);
+            grid-template-rows: repeat (2, 130px);
+            gap: 20px;
+        }
+        .photogrid img {
+            width:200px;
+            height:160px;
+            object-fit: cover;
+            border: 3px solid #2f9c5c;
+            border-radius: 6px;
+            position:relative;
+            z-index:1;
+            cursor:pointer;
+            transition:
+                transform 0.35s ease,
+                filter 0.35s ease;
+        }
+
+        .photogrid:hover img:not(:hover) {
+            filter: blur(4px);
+        }
+        .photogrid img:hover {
+            transform: scale(2);
+            z-index:10;
+            box-shadow:0 10px 30px rgba(0, 0, 0, 0. 45);
 
         }
-    /*projects section*/
+        
+        /*projects section*/
         .projects-grid {
             display:grid;
             grid-template-columns:  repeat(auto-fit, minmax(260px, 1fr));
